@@ -1,6 +1,6 @@
-# # MÓDULO PROGRAMADOR WEB
-# ## Desarrollo de Proyecto Aplicación e-commerce
-# ### Contenido
+# MÓDULO PROGRAMADOR WEB
+## Desarrollo de Proyecto Aplicación e-commerce
+### Contenido
 
 ### REQUERIMIENTOS MÍNIMOS del proyecto completo  
 * Información del Producto con Descripción Básica, mínimo una Imagen del mismo, entre otros
