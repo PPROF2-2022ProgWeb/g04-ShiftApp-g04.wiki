@@ -40,12 +40,3 @@ https://ideaboardz.com/for/Sprint%203/4723227
 ### Retrospective:
 https://ideaboardz.com/for/Sprint%204/4723228
 
-## Sprint 5
-### Planing
-
-### Daily
-
-### Review
-
-### Retrospective:
-https://ideaboardz.com/for/Sprint%205/4723231
