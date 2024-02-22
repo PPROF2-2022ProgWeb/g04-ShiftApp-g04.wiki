@@ -2,6 +2,7 @@
 
 ## Sprint 1
 ### Planing
+https://app.planitpoker.com/room/mxxTjGw4o6mdDrgP3oaHHhxA0dr6fTAd
 
 ### Daily
 
